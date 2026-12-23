@@ -5,14 +5,31 @@ TripPix AI is an intelligent travel photo application currently in early develop
 ## Status
 
 - **Phase 0 (Complete):** GitHub setup, repository initialization, ignore rules, and environment template.
+- **Phase 1 (Complete):** Requirements analysis, system architecture, ER diagram & PostgreSQL/`pgvector` schema, AI pipeline design, REST API specification, frontend navigation, backend structure, privacy/security design, and development roadmap.
+
+## Documentation
+
+| Document | Contents |
+| --- | --- |
+| [01 — Requirements Analysis](docs/01-requirements-analysis.md) | Personas, functional/non-functional requirements, edge cases, MVP scope |
+| [02 — System Architecture](docs/02-system-architecture.md) | Architecture diagram, component responsibilities, data flows, ADRs |
+| [03 — Database Design](docs/03-database-design.md) | ER diagram, PostgreSQL + `pgvector` schema, biometric hard-delete semantics |
+| [04 — AI Processing Pipeline](docs/04-ai-pipeline.md) | Enrollment, detection, recognition, backfill, thresholds, licensing notes |
+| [05 — REST API Specification](docs/05-api-specification.md) | `/api/v1` conventions, endpoints, sample request/response payloads |
+| [06 — Frontend Navigation](docs/06-frontend-navigation.md) | Expo Router tree, deep links, upload queue, UX states |
+| [07 — Backend Structure](docs/07-backend-structure.md) | Monorepo & layered FastAPI/Celery/AI directory layout |
+| [08 — Privacy & Security](docs/08-privacy-and-security.md) | Biometric privacy principles, threat model, RBAC matrix, launch checklist |
+| [09 — Development Roadmap](docs/09-development-roadmap.md) | Phased delivery plan (Phase 2–8), exit criteria, risks & mitigations |
 
 ## Planned Tech Stack
 
-- **Mobile App:** React Native & Expo
+- **Mobile App:** React Native, Expo & TypeScript
 - **Backend API:** Python & FastAPI
-- **Database:** PostgreSQL
-- **Cache / Queue:** Redis
-- **AI / ML:** Custom and/or API-backed AI models (weights and private datasets excluded from Git)
+- **Face Detection & Recognition:** RetinaFace + ArcFace (via InsightFace / ONNX Runtime) & OpenCV
+- **Database:** PostgreSQL + `pgvector`
+- **Image Storage:** AWS S3 (private bucket, pre-signed URLs)
+- **Background Processing:** Celery & Redis
+- **Authentication:** Firebase Authentication
 
 ## Getting Started
 
