@@ -1,0 +1,10 @@
+[project]
+name = "trippix-ai-backend"
+version = "0.3.0"
+description = "TripPix AI FastAPI Backend & PostgreSQL Data Layer"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
