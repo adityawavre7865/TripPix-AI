@@ -6,6 +6,7 @@ TripPix AI is an intelligent travel photo application currently in early develop
 
 - **Phase 0 (Complete):** GitHub setup, repository initialization, ignore rules, and environment template.
 - **Phase 1 (Complete):** Requirements analysis, system architecture, ER diagram & PostgreSQL/`pgvector` schema, AI pipeline design, REST API specification, frontend navigation, backend structure, privacy/security design, and development roadmap.
+- **Phase 2 (Complete):** React Native + Expo + TypeScript mobile frontend in [`mobile/`](mobile/README.md) with all 19 screens, bottom navigation (`Home`, `My Albums`, `Upload`, `Profile`), reusable UI components, and interactive mock data (no backend connected yet).
 
 ## Documentation
 

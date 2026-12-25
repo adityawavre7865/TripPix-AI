@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "TripPix AI",
+    "slug": "trippix-ai",
+    "scheme": "trippix",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#084852",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.trippix.ai",
+      "infoPlist": {
+        "NSCameraUsageDescription": "TripPix AI uses the camera for voluntary selfie enrollment and scanning trip invitation QR codes.",
+        "NSPhotoLibraryUsageDescription": "TripPix AI accesses your photo library so you can upload trip memories and save downloaded photos.",
+        "NSPhotoLibraryAddUsageDescription": "TripPix AI saves trip photographs you choose to download to your library."
+      }
+    },
+    "android": {
+      "package": "com.trippix.ai",
+      "adaptiveIcon": {
+        "backgroundColor": "#0E6B78",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "TripPix AI needs access to your photos to upload trip memories.",
+          "cameraPermission": "TripPix AI needs camera access for voluntary selfie enrollment and QR scanning."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow TripPix AI to access your photos.",
+          "savePhotosPermission": "Allow TripPix AI to save downloaded trip photographs."
+        }
+      ]
+    ]
+  }
+}
